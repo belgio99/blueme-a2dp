@@ -1,0 +1,14 @@
+build/
+uf2/
+log/
+env.local.sh
+node_modules/
+.npm-cache/
+__pycache__/
+.DS_Store
+emulator/firmware/
+emulator/results/
+emulator/*.img
+emulator/timing/snap/
+emulator/timing/sim
+emulator/timing/base.sym

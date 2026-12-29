@@ -1,0 +1,16 @@
+{
+  "name": "blueme-emulator",
+  "version": "1.0.0",
+  "description": "The firmware in an emulated RP2040, with a USB host that behaves like the car",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "private": true,
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "rp2040js": "^1.4.4"
+  }
+}
